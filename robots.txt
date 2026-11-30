@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://accutech.co.in/sitemap.xml
